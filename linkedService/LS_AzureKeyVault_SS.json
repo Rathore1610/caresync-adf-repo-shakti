@@ -1,0 +1,10 @@
+{
+	"name": "LS_AzureKeyVault_SS",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://caresync-keyvault-shakti.vault.azure.net/"
+		}
+	}
+}
