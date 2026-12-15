@@ -1,0 +1,10 @@
+{
+	"name": "LS_ADLS_SS",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresyncprojectshakti.dfs.core.windows.net/"
+		}
+	}
+}
